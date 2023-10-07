@@ -4,7 +4,7 @@ The ontology documentation script can export the following graph data exports. C
 | ------------- | ------------- |
 | Cypher (CYPHER)  | Neo4J |
 | Graph Definition Format (GDF)  | [Gephi](https://gephi.org) |
-| Graph Exchange Format (GEXF)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
+| [Graph Exchange XML Format (GEXF)](http://gexf.net/)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
 | Graph Markup Language (GraphML)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
 | Graph Modeling Language (GML)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
 | Trivial Graph Format (TGF)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
