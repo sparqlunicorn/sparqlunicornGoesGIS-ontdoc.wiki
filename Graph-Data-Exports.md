@@ -8,6 +8,6 @@ The ontology documentation script can export the following graph data exports. C
 | [Graph Markup Language (GraphML)](http://graphml.graphdrawing.org)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
 | [Graph Modeling Language (GML)](http://www.infosun.fim.uni-passau.de/Graphlet/GML/gml-tr.html)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
 | [GraphViz DOT (DOT)](http://www.graphviz.org/) | [Gephi](https://gephi.org) |
-| [Pajekt NET (NET)](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/pajekman.pdf) | [Gephi](https://gephi.org) |
+| [Pajek NET (NET)](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/pajekman.pdf) | [Gephi](https://gephi.org) |
 | Trivial Graph Format (TGF)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
 | [Tulip Graph Format (TLP)](http://tulip.labri.fr/TulipDrupal/?q=tlp-file-format)  | [Gephi](https://gephi.org), [yEd](https://www.yworks.com/products/yed) |
