@@ -1,0 +1,5 @@
+The following exports can be generated in addition to the default exports of TTL and JSON-LD:
+
+| Format Description  | Compatible Software | 
+| ------------- | ------------- |
+| [Notation3 (n3)](https://www.w3.org/TeamSubmission/n3/)  | rdflib |
