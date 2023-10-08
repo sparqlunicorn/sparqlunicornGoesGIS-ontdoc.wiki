@@ -1,0 +1,3 @@
+# Data Exports
+## [Graph Data Exports](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Graph-Data-Exports)
+## [RDF Data Exports](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/RDF-Data-Exports)
