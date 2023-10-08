@@ -8,9 +8,9 @@ The OGC API Features static API exposes the following API calls:
 * /index.json Landing Page in JSON Format
 * /api/index.json OpenAPI documentation of the OGC API Features API
 * /collections/index.json List FeatureCollections defined in the static API
-* /collections/{id}/index.json List a data schema for items present in the feature collection with name {id}
-* /collections/{id}/items/index.json List items included in the feature collection with identifier {id}
-* /collections/{id}/items/{fid}/index.json Return the feature with feature id {fid} in FeatureCollection {id}
+* /collections/{collectionId}/index.json List a data schema for items present in the feature collection with name {id}
+* /collections/{collectionId}/items/index.json List items included in the feature collection with identifier {id}
+* /collections/{collectionId}/items/{featureid}/index.json Return the feature with feature id {fid} in FeatureCollection {id}
 
 ## API Capabilities
 
