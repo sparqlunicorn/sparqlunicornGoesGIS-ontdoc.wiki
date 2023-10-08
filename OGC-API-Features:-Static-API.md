@@ -32,5 +32,15 @@ This static API can be accessed in QGIS using the following link :https://resear
 * FeatureCollections: https://research-squirrel-engineers.github.io/collections/
 * Military Camps Collection: https://research-squirrel-engineers.github.io/collections/MilitaryCamp_collection/
 * Military Camps Collection Items: https://research-squirrel-engineers.github.io/collections/MilitaryCamp_collection/items/index.json
-* Military Camps Collection Item Limes 26: https://research-squirrel-engineers.github.io/limes/collections/MilitaryCamp_collection/items/limes_26/index.json
+* Military Camps Collection Item "Limes 26": https://research-squirrel-engineers.github.io/limes/collections/MilitaryCamp_collection/items/limes_26/index.json
+
+## Remarks
+
+Features of the webspace might impact the URLs given to OGC API Features Clients.
+
+### GitHub Pages and Content Negotiation
+
+GitHub Pages, at the time of writing, does not support content negotiation.
+This requires the definition of most URIs to end with "index.json"
+Webspaces with content negotiation and the correct request header do not need the definition of "index.json" at the end of the URL and will resolve to "index.json" automatically.
 
