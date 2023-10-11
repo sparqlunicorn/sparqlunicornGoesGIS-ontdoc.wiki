@@ -4,3 +4,4 @@
   * [RDF Data Exports](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/RDF-Data-Exports)
 * [Static APIs](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Static-APIs)
   * [OGC API Features](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/OGC-API-Features:-Static-API)
+  * [IIIF Presentation API](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/IIIF-Static-API)
