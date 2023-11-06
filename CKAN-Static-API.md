@@ -1,0 +1,1 @@
+This page introduces the CKAN static API which is generated using the documentation script.
