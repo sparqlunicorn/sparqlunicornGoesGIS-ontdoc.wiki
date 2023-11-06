@@ -5,3 +5,4 @@
 * [Static APIs](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Static-APIs)
   * [OGC API Features](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/OGC-API-Features:-Static-API)
   * [IIIF Presentation API](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/IIIF-Static-API)
+  * [CKAN Static API](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/CKAN-Static-API)
