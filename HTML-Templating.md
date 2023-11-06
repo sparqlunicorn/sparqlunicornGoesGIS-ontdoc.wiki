@@ -1,5 +1,3 @@
-# HTML Templating
-
 This page aims to explain how to set up your own HTML template for the use with the ontology documentation script.
 
 A default template is available in this repository and should be a reference for developing further templates.
