@@ -17,7 +17,7 @@ This page explains templating variables that are recognized by the documentation
 * ***{{proprelationpath}}***: The location of the generated file proprelations.js, which contains the data for relations between instances
 * ***{{relativedepth}}***: The depth of the current page relative to the baseurl measured by the amount for folders
 * ***{{subject}}***: The URI of the subject for which the current HTML page is rendered
-* ***{{startscriptpath}}***: The path to "js/starscripts.js"
+* ***{{startscriptpath}}***: The path to "js/startscripts.js"
 * ***{{stylepath}}***: The path to "css/style.css"
 * ***{{video}}***: The  video URL of an identified video file
 * ***{{title}}***: The title of the HTML deployment
