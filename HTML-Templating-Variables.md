@@ -12,6 +12,8 @@ This page explains templating variables which are recognized by the documentatio
 * ***{{license}}***: The license under which the data deployment is released. (Rendered as image if a CC-License)
 * ***{{logo}}***: An HTML element which can serve as the page logo
 * ***{{myfeature}}***: The GeoJSON deployment of a subject with a geometry representation
+* ***{{publisher}}***: A text or HTML string which identifies the publisher of the current HTML deployment
+* ***{{publishing}}***: A text or HTML string which identifies the publishing organization of the current HTML deployment
 * ***{{proprelationpath}}***: The location of the generated file proprelations.js, which contains the data for relations between instances
 * ***{{relativedepth}}***: The depth of the current page relative to the baseurl measured by the amount for folders
 * ***{{subject}}***: The URI of the subject for which the current HTML page is rendered
