@@ -1,4 +1,4 @@
-This page explains templating variables which are recognized by the documentation script and the outputs the script will generate when these are encountered.
+This page explains templating variables that are recognized by the documentation script and the outputs the script will generate when these are encountered.
 
 * ***{{audio}}***: The audio URL of an identified audio file
 * ***{{baselayers}}***: The baselayers which are used as background layers behind the Leaflet map in the map template
@@ -13,7 +13,7 @@ This page explains templating variables which are recognized by the documentatio
 * ***{{logo}}***: An HTML element which can serve as the page logo
 * ***{{myfeature}}***: The GeoJSON deployment of a subject with a geometry representation
 * ***{{publisher}}***: A text or HTML string which identifies the publisher of the current HTML deployment
-* ***{{publishing}}***: A text or HTML string which identifies the publishing organization of the current HTML deployment
+* ***{{publishingorg}}***: A text or HTML string which identifies the publishing organization of the current HTML deployment
 * ***{{proprelationpath}}***: The location of the generated file proprelations.js, which contains the data for relations between instances
 * ***{{relativedepth}}***: The depth of the current page relative to the baseurl measured by the amount for folders
 * ***{{subject}}***: The URI of the subject for which the current HTML page is rendered
