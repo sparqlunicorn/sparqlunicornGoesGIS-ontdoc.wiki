@@ -1,4 +1,5 @@
 * [Setup](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Setup)
+* [Supported Vocabularies](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Supported-Vocabularies)
 * [Data Exports](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Data-Exports)
   * [Geo Data Exports](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Geo-Data-Exports)
   * [Graph Data Exports](https://github.com/sparqlunicorn/sparqlunicornGoesGIS-ontdoc/wiki/Graph-Data-Exports)
